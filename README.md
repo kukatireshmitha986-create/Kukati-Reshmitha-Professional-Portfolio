@@ -1,153 +1,205 @@
 # Kukati Reshmitha | Professional Portfolio
 
 <p align="center">
-  <img src="public/profile.jpeg" alt="Kukati Reshmitha" width="150" style="border-radius: 50%;" />
+  <img src="public/profile.jpeg" alt="Kukati Reshmitha" width="145" />
 </p>
 
-<h3 align="center">Aspiring Data Analyst | B.Tech Artificial Intelligence & Data Science</h3>
+<h2 align="center">KUKATI RESHMITHA</h2>
+
+<h3 align="center">B.Tech Artificial Intelligence & Data Science | Aspiring Data Analyst</h3>
 
 <p align="center">
-  A personal portfolio showcasing my technical skills, projects, certifications, achievements, and learning journey in Data Science, Analytics, and Artificial Intelligence.
+  Passionate about Data Analytics, Artificial Intelligence, Machine Learning, and building meaningful technology solutions.
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/kukati-reshmitha-724686335">LinkedIn</a> •
+  <a href="https://kukati-reshmitha-professional-portfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Professional_Portfolio-Visit_Website-0D9488?style=for-the-badge&logo=netlify&logoColor=white" alt="Professional Portfolio"/>
+  </a>
+  <a href="https://kukati-reshmitha-professional-portfolio.netlify.app/digital-profile/">
+    <img src="https://img.shields.io/badge/Digital_Profile-View_Profile-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Digital Profile"/>
+  </a>
+  <a href="https://kukati-reshmitha-professional-portfolio.netlify.app/resume.pdf">
+    <img src="https://img.shields.io/badge/Resume-View_PDF-B45309?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/>
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/kukatireshmitha986-create">GitHub</a> •
+  <a href="https://linkedin.com/in/kukati-reshmitha-724686335">LinkedIn</a> •
   <a href="mailto:kukatireshmitha986@gmail.com">Email</a>
 </p>
 
 ---
 
-## About the Project
+## 🌐 Live Portfolio & Professional Links
 
-The **Professional Portfolio** is a personal website developed to present my academic background, technical expertise, practical projects, certifications, internship experience, and achievements in one place.
+Explore my professional work through the following deployed deliverables.
 
-It is designed to provide recruiters, hiring managers, and fellow developers with an overview of my capabilities, interests, and work.
-
-The repository also includes a separate **Digital Profile** webpage that provides a concise, shareable overview of my professional identity.
-
-## Live Pages
-
-| Page | Description |
-|---|---|
-| Professional Portfolio | Main portfolio website |
-| Digital Profile | Separate professional profile webpage |
-| Resume | Downloadable PDF resume |
-
-**Local routes:**
-- Main Portfolio: `/`
-- Digital Profile: `/digital-profile/`
-- Resume: `/resume.pdf`
-
-## Features
-
-- Professional introduction and profile section.
-- Academic background and educational qualifications.
-- Technical skills organized by category.
-- Project showcase with descriptions, screenshots, and GitHub links.
-- Internship experience and certifications.
-- Achievements and extracurricular activities.
-- Languages section.
-- Social media and contact links.
-- Downloadable resume.
-- Separate Digital Profile webpage.
-- Responsive layout for different screen sizes.
-
-## Technology Stack
-
-| Category | Technologies |
-|---|---|
-| Frontend | React.js |
-| Build Tool | Vite |
-| Markup | HTML5 |
-| Styling | CSS3 |
-| Programming | JavaScript |
-| Version Control | Git and GitHub |
-| Deployment | Netlify |
-
-## Featured Projects
-
-The portfolio showcases the following projects:
-
-| Project | Description | Repository |
+| Deliverable | Description | Live URL |
 |---|---|---|
-| StudyFlow AI | AI-assisted smart study planning application | [GitHub](https://github.com/kukatireshmitha986-create/StudyFlow-AI-Smart-Planner) |
-| FinSight AI | Financial analytics and AI-based insights project | [GitHub](https://github.com/kukatireshmitha986-create/FinSightAI) |
-| TaskFlow Pro | Task management application with API documentation | [GitHub](https://github.com/kukatireshmitha986-create/TaskFlow-Pro) |
-| Waste Classification | Deep learning-based waste classification project | [GitHub](https://github.com/kukatireshmitha986-create/Waste-Classification-DL) |
-| Heart Disease EDA | Exploratory data analysis of heart disease data | [GitHub](https://github.com/kukatireshmitha986-create/EDA_Project) |
-| Stock Market Analytics | Stock market data analysis project | [GitHub](https://github.com/kukatireshmitha986-create/Stock_Project) |
-| PhonePe Pulse Analytics | Data analytics and visualization using PhonePe Pulse data | [GitHub](https://github.com/kukatireshmitha986-create/PhonePe-Pulse-Analytics) |
+| **Professional Portfolio** | My complete portfolio featuring projects, technical skills, education, internship experience, certifications, and achievements. | [Visit Portfolio ↗](https://kukati-reshmitha-professional-portfolio.netlify.app/) |
+| **Digital Profile** | A separate professional profile webpage presenting my background, skills, projects, and professional identity. | [Visit Digital Profile ↗](https://kukati-reshmitha-professional-portfolio.netlify.app/digital-profile/) |
+| **Professional Resume** | My resume in PDF format, available to view and download. | [View / Download Resume ↗](https://kukati-reshmitha-professional-portfolio.netlify.app/resume.pdf) |
 
-## Technical Skills
+**Hosting:** Netlify  
+**Source Code:** GitHub  
+**Deployment:** Continuous deployment through GitHub integration.
 
-**Programming:** Python, Java (Basic), SQL, JavaScript
+---
 
-**Data Analytics:** Excel, Pandas, NumPy, Exploratory Data Analysis, Data Visualization, Plotly
+## 👩‍💻 About Me
 
-**Business Intelligence:** Power BI
+Hello! I am **Kukati Reshmitha**, a Bachelor of Technology student specializing in Artificial Intelligence and Data Science at Prathyusha Engineering College.
 
-**Databases:** SQLite, MongoDB
+I am an aspiring Data Analyst with a strong interest in exploring data, discovering patterns, generating insights, and solving real-world problems using technology.
 
-**Artificial Intelligence & Machine Learning:** Scikit-learn, Machine Learning Fundamentals, Predictive Analytics, Deep Learning Fundamentals
+I enjoy working with Python, SQL, Excel, data visualization tools, and machine learning technologies. Through academic learning, internships, certifications, and practical projects, I continuously work towards strengthening my technical and analytical abilities.
 
-**Web Development:** HTML5, CSS3, React.js, Node.js, FastAPI
+**Career Interests:**
+- Data Analytics and Business Intelligence
+- Data Science and Machine Learning
+- Artificial Intelligence
+- Data Visualization and Predictive Analytics
 
-**Tools:** Git, GitHub, Streamlit, VS Code
+---
 
-## Internship Experience
+## 🛠️ Technical Skills
 
-**Data Science Intern — Thiranex**
+| Category | Technologies & Skills |
+|---|---|
+| Programming Languages | Python, Java (Basic), SQL, JavaScript |
+| Data Analytics | Pandas, NumPy, Excel, Exploratory Data Analysis |
+| Data Visualization | Power BI, Plotly, Streamlit |
+| Databases | SQLite, MongoDB |
+| AI & Machine Learning | Scikit-learn, Machine Learning Fundamentals, Predictive Analytics, Deep Learning Fundamentals |
+| Web Development | HTML5, CSS3, React.js, Node.js, FastAPI |
+| Tools | Git, GitHub, VS Code |
 
-*28 May 2026 – 27 June 2026*
+---
+
+## 🚀 Projects
+
+The following projects demonstrate my practical experience across data analytics, machine learning, deep learning, and application development.
+
+### 1. StudyFlow AI – Smart Study Planner
+
+An AI-assisted study planning application designed to help students organize study sessions, track academic progress, and improve study consistency.
+
+**Technologies:** React.js, Node.js, Express.js, MongoDB, Python, FastAPI, Scikit-learn.
+
+[GitHub Repository](https://github.com/kukatireshmitha986-create/StudyFlow-AI-Smart-Planner)
+
+### 2. FinSight AI – Financial Analytics
+
+A financial analytics project focused on exploring financial data and presenting meaningful insights through data-driven analysis and visualizations.
+
+**Technologies:** Python, Data Analytics, Data Visualization, AI/ML.
+
+[GitHub Repository](https://github.com/kukatireshmitha986-create/FinSightAI)
+
+### 3. TaskFlow Pro – Task Management Application
+
+A task management application featuring structured backend APIs and interactive API documentation.
+
+**Technologies:** JavaScript, Node.js, Express.js, REST APIs.
+
+[GitHub Repository](https://github.com/kukatireshmitha986-create/TaskFlow-Pro) | [Live API Documentation](https://taskflow-pro-60ta.onrender.com/api-docs)
+
+### 4. Waste Classification – Deep Learning
+
+A deep learning project focused on image-based waste classification using machine learning and image classification techniques.
+
+**Technologies:** Python, Deep Learning, Image Classification.
+
+[GitHub Repository](https://github.com/kukatireshmitha986-create/Waste-Classification-DL)
+
+### 5. Heart Disease – Exploratory Data Analysis
+
+An exploratory data analysis project involving data preparation, statistical exploration, and visualization to identify patterns in heart disease data.
+
+**Technologies:** Python, Pandas, NumPy, Data Visualization.
+
+[GitHub Repository](https://github.com/kukatireshmitha986-create/EDA_Project)
+
+### 6. Stock Market Analytics
+
+A data analytics project focused on examining stock market information and visualizing trends to support data-driven understanding.
+
+**Technologies:** Python, Data Analysis, Data Visualization.
+
+[GitHub Repository](https://github.com/kukatireshmitha986-create/Stock_Project)
+
+### 7. PhonePe Pulse Analytics
+
+A data analytics project using PhonePe Pulse data to explore digital payment trends and present meaningful insights through visualizations.
+
+**Technologies:** Python, SQL, Data Analytics, Data Visualization.
+
+[GitHub Repository](https://github.com/kukatireshmitha986-create/PhonePe-Pulse-Analytics)
+
+---
+
+## 💼 Internship Experience
+
+### Data Science Intern – Thiranex
+
+**Duration:** 28 May 2026 – 27 June 2026
 
 - Worked on data preprocessing and exploratory data analysis.
-- Gained practical exposure to model building and data visualization.
-- Used Python-based tools and libraries for data-oriented tasks.
+- Gained practical exposure to machine learning model building.
+- Used Python-based tools for data analysis and visualization.
+- Developed an understanding of data science workflows.
 - Received a Certificate of Achievement.
 
-## Certifications
+---
 
-- NPTEL — Python for Data Science (Elite, 78%).
-- NPTEL — Introduction to Internet of Things (Elite, 87%).
-- Deloitte — Data Analytics Job Simulation (Forage).
-- GeeksforGeeks — Python Skill Up.
-- HP LIFE / HP Foundation — AI for Beginners.
-- Microsoft Excel — Data Analysis & Spreadsheet Skills.
+## 📜 Certifications
 
-## Achievements & Activities
+| Certification | Organization / Platform | Achievement |
+|---|---|---|
+| Python for Data Science | NPTEL | Elite – 78% |
+| Introduction to Internet of Things | NPTEL | Elite – 87% |
+| Data Analytics Job Simulation | Deloitte – Forage | Completed |
+| Python Skill Up | GeeksforGeeks | Certified |
+| AI for Beginners | HP LIFE / HP Foundation | Completed |
+| Microsoft Excel – Data Analysis & Spreadsheet Skills | Excel Certification | Completed |
+
+---
+
+## 🏆 Achievements & Activities
 
 - **AlgoUniversity Technology Fellowship 2025:** Qualified Stage 1 and advanced to Stage 2.
 - **TechathonX 2026:** Participated in a 24-hour hackathon organized at Prathyusha Engineering College.
-- **EcoExchange:** Developed as a project associated with the hackathon experience.
+- **EcoExchange:** Developed as a project associated with my TechathonX hackathon experience.
 
-Related project updates:
-- [EcoExchange – LinkedIn Post 1](https://lnkd.in/p/gFyr8wsz)
-- [EcoExchange – LinkedIn Post 2](https://lnkd.in/p/g_zTavuC)
+**EcoExchange – Project Updates:**
+- [LinkedIn Project Post 1](https://lnkd.in/p/gFyr8wsz)
+- [LinkedIn Project Post 2](https://lnkd.in/p/g_zTavuC)
 
-## Education
+---
 
-**Bachelor of Technology – Artificial Intelligence & Data Science**  
-Prathyusha Engineering College  
-2024 – 2028
+## 🎓 Education
 
-**Higher Secondary Education**  
-Ratnam Junior College  
-Percentage: 95.9%
+| Qualification | Institution | Academic Performance |
+|---|---|---|
+| B.Tech – Artificial Intelligence & Data Science | Prathyusha Engineering College | 2024–2028 |
+| Intermediate | Ratnam Junior College | 95.9% |
+| SSC | Ratnam High School | 95.5% |
 
-**Secondary School Education**  
-Ratnam High School  
-Percentage: 95.5%
+---
 
-## Languages
+## 🌍 Languages
 
-- English — Advanced
-- Telugu — Native
-- Tamil — Basic
+- English – Advanced
+- Telugu – Native
+- Tamil – Basic
 
-## Run Locally
+---
 
-Follow these steps to run the portfolio on your local machine.
+## 💻 Run the Project Locally
+
+You can clone and run this portfolio on your local machine.
 
 ### Prerequisites
 
@@ -155,51 +207,57 @@ Follow these steps to run the portfolio on your local machine.
 - npm
 - Git
 
-### 1. Clone the repository
+### Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/kukatireshmitha986-create/Kukati-Reshmitha-Professional-Portfolio.git
 ```
 
-### 2. Navigate to the project directory
+### Step 2: Navigate to the Project Directory
 
 ```bash
 cd Kukati-Reshmitha-Professional-Portfolio
 ```
 
-### 3. Install dependencies
+### Step 3: Install Dependencies
 
 ```bash
 npm install
 ```
 
-### 4. Start the development server
+### Step 4: Start the Development Server
 
 ```bash
 npm run dev
 ```
 
-Open the local URL displayed in your terminal, usually:
+Open the local URL displayed in your terminal.
+
+Usually:
 
 ```text
 http://localhost:5173/
 ```
 
-Access the Digital Profile at:
-
-```text
-http://localhost:5173/digital-profile/
-```
-
-### 5. Create a production build
+### Step 5: Build for Production
 
 ```bash
 npm run build
 ```
 
-The production-ready files are generated inside the `dist/` directory.
+The optimized production files will be generated in the `dist/` directory.
 
-## Project Structure
+### Local Page Routes
+
+| Page | Local URL |
+|---|---|
+| Professional Portfolio | `http://localhost:5173/` |
+| Digital Profile | `http://localhost:5173/digital-profile/` |
+| Resume | `http://localhost:5173/resume.pdf` |
+
+---
+
+## 📁 Project Structure
 
 ```text
 Kukati-Reshmitha-Professional-Portfolio/
@@ -242,38 +300,45 @@ Kukati-Reshmitha-Professional-Portfolio/
 └── README.md
 ```
 
-## Deployment
+---
 
-The portfolio is configured as a Vite application with two build entry points:
+## ☁️ Deployment & Hosting
 
-- Main portfolio website.
-- Separate Digital Profile webpage.
+The portfolio is deployed using **Netlify**, with GitHub as its source code repository.
 
-It can be deployed using **Netlify** by connecting the GitHub repository.
-
-Recommended build settings:
-
-| Setting | Value |
+| Configuration | Value |
 |---|---|
-| Build command | `npm run build` |
-| Publish directory | `dist` |
+| Hosting Platform | Netlify |
+| Frontend Framework | React.js |
+| Build Tool | Vite |
+| Source Control | GitHub |
+| Deployment Branch | `main` |
+| Build Command | `npm run build` |
+| Publish Directory | `dist` |
 
-Both pages should be verified after deployment.
+### Continuous Deployment
 
-## Contact
+The GitHub repository is connected to Netlify. Whenever changes are successfully pushed to the `main` branch, Netlify automatically triggers a new production deployment.
 
-**Kukati Reshmitha**  
-B.Tech Artificial Intelligence & Data Science  
-Aspiring Data Analyst
+**Live Deployment:**  
+[https://kukati-reshmitha-professional-portfolio.netlify.app/](https://kukati-reshmitha-professional-portfolio.netlify.app/)
 
-- Email: [kukatireshmitha986@gmail.com](mailto:kukatireshmitha986@gmail.com)
-- LinkedIn: [linkedin.com/in/kukati-reshmitha-724686335](https://linkedin.com/in/kukati-reshmitha-724686335)
-- GitHub: [github.com/kukatireshmitha986-create](https://github.com/kukatireshmitha986-create)
+---
+
+## 📬 Connect With Me
+
+I am open to learning opportunities, internships, collaborative projects, and opportunities to grow in Data Analytics, Data Science, and Artificial Intelligence.
+
+| Platform | Link |
+|---|---|
+| Email | [kukatireshmitha986@gmail.com](mailto:kukatireshmitha986@gmail.com) |
+| LinkedIn | [Kukati Reshmitha](https://linkedin.com/in/kukati-reshmitha-724686335) |
+| GitHub | [kukatireshmitha986-create](https://github.com/kukatireshmitha986-create) |
 
 ---
 
 <p align="center">
-  <b>Thank you for visiting my portfolio!</b>
-  <br/>
-  Always learning, building, and exploring new possibilities through technology.
+  <b>Thank you for visiting my GitHub portfolio!</b>
+  <br/><br/>
+  Learning Continuously • Building Consistently • Growing Through Technology
 </p>
